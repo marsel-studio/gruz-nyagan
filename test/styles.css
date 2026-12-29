@@ -1,0 +1,366 @@
+
+@font-face{font-family:Russo;src:url("assets/russo.woff2?v=4") format("woff2");font-weight:400;font-display:swap}
+
+@font-face{font-family:Manrope;src:url("assets/manrope-regular.woff2?v=4") format("woff2");font-weight:400;font-display:swap}
+
+@font-face{font-family:Manrope;src:url("assets/manrope-bold.woff2?v=4") format("woff2");font-weight:700;font-display:swap}
+
+:root{--ink:#0b0b0c;--panel:#171719;--y:#ffc400;--text:#f6f4ee;--muted:#c8c4ba;--gutter:clamp(22px,5vw,84px);font:16px/1.53 Manrope,Arial,sans-serif;color:var(--text);background:var(--ink);scroll-behavior:smooth;scroll-padding-top:18px}
+
+*{box-sizing:border-box}
+body{margin:0}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid white;outline-offset:4px}
+a:hover{text-decoration:underline;text-underline-offset:.2em}
+h1,h2,p,figure,dl{margin:0}
+img{display:block;width:auto;max-width:100%}
+.shell{width:min(1660px,100%);margin:auto;padding-inline:var(--gutter)}
+.nav{min-height:84px;display:flex;align-items:center;justify-content:space-between;gap:26px}
+.nav .brand{display:block;width:220px;flex-shrink:0}
+.nav .brand img{width:100%;height:auto}
+.nav nav{display:flex;align-items:center;gap:clamp(22px,3vw,48px);font-size:14px}
+.nav nav a:hover{color:var(--y)}
+.nav .phone{font-weight:700;white-space:nowrap;display:flex;align-items:center;gap:10px;font-size:15px}
+.ico{height:20px;width:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.phone svg{color:var(--y)}
+
+.hero{max-width:1800px;margin:auto}
+.hero h1{font-family:Russo,Manrope,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:-.028em;line-height:1.03}
+.hero h1 span{display:block}
+.lead{font-size:clamp(17px,1.35vw,22px);line-height:1.53;color:var(--muted);max-width:36em}
+.links{display:flex;align-items:center;flex-wrap:wrap;gap:21px;margin-top:27px}
+.cta{display:inline-flex;align-items:center;justify-content:space-between;gap:21px;color:var(--ink);background:var(--y);font-size:16px;font-weight:700;min-height:56px;padding:12px 25px 12px 30px;clip-path:polygon(5% 0,100% 0,95% 100%,0 100%);transition:transform .18s ease-out,background .18s ease-out}
+.cta:hover{background:#ffdf56;transform:translateY(-2px);text-decoration:none}
+.cta .ico{width:22px;height:22px}
+.allrates{font-size:14px;text-decoration:underline;text-underline-offset:5px;font-weight:700}
+.price{display:flex;gap:11px;align-items:baseline;color:var(--muted);margin:28px 0 0;font-size:14px}
+.price b{color:var(--y);font-family:Russo,Manrope,sans-serif;font-weight:400;font-size:34px;line-height:1;letter-spacing:-.02em;white-space:nowrap}
+.price .ruble{font-weight:700;color:var(--y);font-family:Manrope,sans-serif;font-size:.81em}
+.price span{color:var(--text)}
+.graphic{overflow:hidden;position:relative;isolation:isolate;min-width:0}
+
+.hero-a{min-height:590px;display:grid;grid-template-columns: minmax(0,.84fr) minmax(0,1.16fr);gap:clamp(20px,2.1vw,36px);padding-left:max(var(--gutter),calc((100vw - 1660px)/2 + var(--gutter)));align-items:stretch}
+
+.hero-a .hero-copy{align-self:center;max-width:640px;padding:65px 0 58px;min-width:0}
+
+.hero-a h1{font-size:clamp(35px,4.0vw,63px);color:var(--y);margin-bottom:26px}
+.hero-a h1 span{font-size:.77em;color:var(--text);margin-top:8px;letter-spacing:.002em}
+
+.hero-a .graphic{min-height:610px;background:#a27832;position:relative;clip-path:polygon(7% 0,100% 0,100% 100%,0 100%)}
+
+.hero-a .graphic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 48%}
+
+.hero-a .graphic:before{content:"";position:absolute;inset:0;z-index:2;background:var(--y);clip-path:polygon(6.7% 0,7.7% 0,1% 100%,0 100%);pointer-events:none}
+
+.hero-a .graphic .caption{position:absolute;bottom:0;right:0;background:var(--ink);color:var(--text);z-index:2;padding:10px 24px;font-size:12px}
+
+.hero-a .art-mobile{display:none}
+
+.tariffs{background:var(--panel)}
+.tariffs .shell{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;min-height:154px;align-items:stretch;padding-block:0}
+.tariff{padding:27px 26px;display:grid;align-content:center;gap:3px;white-space:nowrap}
+.tariff:first-child{padding-left:0}
+[data-ui="rate-table"] .tariff+.tariff{border-left:1px solid #3c3a34}
+.tariff:last-child{padding-right:0}
+.tariff dt{font-size:14px;color:var(--muted)}
+.tariff dd{font-family:Russo,Manrope,sans-serif;font-size:clamp(27px,2.4vw,36px);line-height:1.18;color:var(--text);margin:0}
+.tariff dd .ruble{font:700 .65em Manrope,sans-serif;color:var(--y)}
+.tariff dd small{font:400 14px Manrope,sans-serif;color:var(--muted)}
+
+
+
+
+
+
+
+
+
+
+
+
+
+::selection{background:var(--y);color:var(--ink)}
+
+@media(max-width:1150px){.hero-a{grid-template-columns:1.02fr 1fr;gap:22px}
+.hero-a h1{font-size:clamp(32px,4.1vw,52px)}
+.hero-a .graphic{min-height:525px}
+.hero-a .hero-copy{padding:48px 0}
+}
+
+@media(max-width:850px){.nav .brand{width:180px}
+.nav nav{gap:17px;font-size:13px}
+.nav .phone{font-size:13px}
+.hero-a{min-height:500px}
+.hero-a .graphic{min-height:490px}
+.hero-a .hero-copy{padding:38px 0}
+.hero-a h1{font-size:clamp(30px,4.0vw,42px)}
+.price b{font-size:29px}
+.cta{gap:12px;font-size:14px;padding-inline:20px;min-height:51px}
+.allrates{font-size:13px}
+.tariff{padding:20px 16px}
+.tariff dd{font-size:27px}
+}
+
+@media(max-width:700px){:root{--gutter:20px}
+.nav{min-height:68px;gap:9px}
+.nav .brand{width:157px}
+.nav nav{display:none}
+.nav .phone{font-size:13px;gap:6px}
+.nav .phone .ico{width:16px}
+.hero-a{display:flex;flex-direction:column;gap:20px;padding:0;min-height:0}
+.hero-a .hero-copy{padding:26px var(--gutter) 0}
+.hero-a h1{font-size:clamp(30px,8.35vw,46px);margin-bottom:15px;line-height:1.10}
+.hero-a h1 span{font-size:.86em;margin-top:4px}
+.lead{font-size:15px;line-height:1.5}
+.price{margin-top:18px}
+.price b{font-size:27px}
+.links{margin-top:18px;gap:18px}
+.cta{font-size:14px;min-height:48px;gap:14px}
+.hero-a .graphic{min-height:0;width:100%;height:auto;aspect-ratio:1.45;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+.hero-a .graphic img{object-fit:cover;object-position:64% 48%}
+.hero-a .graphic::before{clip-path:polygon(0 0,100% 0,100% 1.5%,0 1.5%)}
+.hero-a .graphic .caption{font-size:10px;padding:5px 13px}
+.tariffs .shell{grid-template-columns:1fr;min-height:0;padding:16px var(--gutter)}
+.tariff,.tariff:first-child,.tariff:last-child{padding:13px 0;grid-template-columns:1fr 1fr;align-items:center;gap:4px}
+[data-ui="rate-table"] .tariff+.tariff{border-left:0;border-top:1px solid #3c3a34}
+.tariff dd{text-align:right;font-size:22px}
+.tariff dd small{font-size:12px}
+.tariff dt{font-size:13px}
+
+}
+
+@media(max-width:360px){:root{--gutter:16px}
+.nav .brand{width:130px}
+.nav .phone{font-size:11.5px}
+.nav .phone .ico{width:14px}
+.hero-a h1{font-size:27px}
+.cta{padding-inline:19px;gap:9px}
+.allrates{font-size:12px}
+}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}
+}
+
+
+
+
+.hero-a .lead{max-width:31em}
+
+.price span[data-rate]{color:inherit}
+
+[hidden]{display:none!important}
+.defs{position:absolute;width:0;height:0;overflow:hidden}
+.skip{position:absolute;left:8px;top:-150px;background:var(--text);color:var(--ink);z-index:99;padding:.7em 1em}
+.skip:focus{top:8px}
+
+/* Complete ordering experience, using the accepted original brand. */
+:root{color-scheme:dark;--field:#0f0f10;--line:#3c3a36;--inputline:#555149;--focus:#ffe17a;--error:#ffb4a8}
+
+h2{font:400 clamp(29px,3.55vw,47px)/1.07 Russo,Manrope,sans-serif;text-transform:uppercase;letter-spacing:-.012em}
+
+h3{font-size:23px}
+
+button,input,select,textarea{font:inherit;color:inherit;touch-action:manipulation}
+
+button{cursor:pointer}
+button:disabled{opacity:.55;cursor:not-allowed}
+
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.seg label:has(input:focus-visible){outline:2px solid var(--focus);outline-offset:3px}
+
+input[type=checkbox],input[type=radio]{accent-color:var(--y)}
+
+.rate-details{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;padding-block:21px 31px;font-size:14px;color:var(--muted)}
+
+.rate-details p{max-width:60ch}
+.rate-details p:first-child{max-width:58ch}
+
+.rate-details .ico{width:17px;height:17px;color:var(--y);vertical-align:-3px;margin-right:3px}
+
+.rate-details b,.rate-details strong{color:var(--text);font-weight:700}
+
+.booking{background:#151517;padding-block:clamp(42px,5.5vw,79px)}
+
+.booking h2{color:var(--y)}
+.sectioncopy,.contacts p{color:var(--muted);max-width:65ch;margin-top:12px}
+
+.availability{display:flex;flex-wrap:wrap;gap:10px 15px;align-items:baseline;margin-top:18px;padding:13px 15px;border:1px solid #5b5540;background:#1d1b14;font-size:14px}
+
+.availability a,.availability button{color:var(--y);font-weight:700}
+
+.availability button{font-size:13px}
+.availability a:hover{text-decoration:underline}
+
+.ordergrid{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(290px,1fr);gap:clamp(26px,4vw,65px);align-items:start;margin-top:clamp(25px,3vw,44px)}
+
+.formbody{min-width:0}
+fieldset{min-width:0;position:relative;border:0;border-top:1px solid var(--line);margin:0;padding:62px 0 16px}
+
+fieldset+fieldset{margin-top:13px}
+legend{float:left;position:absolute;top:21px;left:0;padding:0;display:flex;align-items:center;gap:10px;font-size:20px;line-height:1.15;font-weight:700}
+
+legend span{font-size:15px;font-family:Russo,Manrope,sans-serif;font-weight:400;color:var(--y)}
+
+.seg{display:flex;width:max-content;max-width:100%;margin-bottom:18px;border:1px solid var(--inputline);border-radius:8px;overflow:hidden}
+
+.seg label{display:flex;align-items:center;justify-content:center;min-height:44px;padding:10px 23px;font-size:14px;font-weight:700;position:relative;cursor:pointer;background:var(--field)}
+
+[data-ui="booking"] .seg label+label{border-left:1px solid var(--inputline)}
+
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+
+.seg label:has(input:checked){background:var(--y);color:var(--ink)}
+
+.seg label:has(input:focus-visible){outline-offset:-3px}
+
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:15px}
+.field{min-width:0;display:grid;align-content:start;gap:5px;margin-bottom:15px}
+
+.field label,#rating label{font-weight:700;font-size:14px}
+.field i{font-style:normal;color:var(--y)}
+.field em{font-size:12px;font-style:normal;font-weight:400;color:var(--muted)}
+
+.field input,.field select,textarea,#stars{width:100%;border:1px solid var(--inputline);border-radius:7px;background:var(--field);color:var(--text);padding:11px 12px;min-height:46px;font-size:16px;line-height:1.3}
+
+input::placeholder,textarea::placeholder{color:#aaa69b;font-size:14px;opacity:1}
+textarea{resize:vertical;min-height:80px}
+.field:last-child{margin-bottom:0}
+.pair .field:last-child{margin-bottom:15px}
+
+fieldset:disabled{opacity:.68}
+
+.opt{display:flex;gap:9px;align-items:flex-start;margin:0 0 15px;font-size:14px;line-height:1.45;cursor:pointer}
+
+.opt input{width:19px;height:19px;flex:0 0 19px;margin:2px 0 0}
+.opt small{display:block;color:var(--muted);font-size:13px;line-height:1.4;margin-top:3px}
+.geoopt{max-width:67ch;margin-bottom:20px}
+.consent{font-size:13px;margin:12px 0 0}
+.consent a{color:var(--y);text-decoration:underline}
+
+[data-ui="booking"] .maprow{display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px;margin-top:5px}
+
+.maprow a{font-weight:700;color:var(--y);text-decoration:underline}
+
+.ac{position:relative}
+[data-ui="booking"] .ac ul{position:absolute;top:100%;left:0;right:0;background:#232325;border:1px solid var(--inputline);border-radius:7px;padding:4px;list-style:none;margin:0;z-index:5;max-height:230px;overflow:auto;box-shadow:0 7px 15px #0007}
+.ac li{padding:9px;font-size:14px;cursor:pointer;border-radius:4px}
+.ac li[aria-selected=true],.ac li:hover{background:#38301a;color:#ffdd65}
+
+.ticket{position:sticky;top:20px;min-width:0;background:#0b0b0c;color:var(--text);border-top:3px solid var(--y);padding:clamp(23px,2.7vw,37px)}
+
+.tickethead{font-size:15px;font-weight:700;color:var(--y)}
+.ticketbody{padding-top:20px}
+.ticketroute{font-size:clamp(22px,1.9vw,28px);font-weight:700;line-height:1.2}
+
+.ticket dl{margin:21px 0}
+.ticket dl div{display:flex;justify-content:space-between;gap:10px;margin:9px 0;font-size:14px}
+.ticket dt{color:var(--muted)}
+.ticket dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+
+[data-ui="booking"] .sum{display:grid;gap:4px;border-top:1px solid var(--line);padding-top:16px}
+.sum span,.ticketnote{font-size:13px;color:var(--muted)}
+
+.sum output{font:400 clamp(34px,3.5vw,53px)/1.10 Russo,Manrope,sans-serif;letter-spacing:-.02em;color:var(--y);font-variant-numeric:tabular-nums}
+
+.ticketnote{line-height:1.45;margin:11px 0 23px}
+
+.button{display:inline-flex;align-items:center;justify-content:center;gap:13px;min-height:49px;padding:10px 18px;font-size:14px;font-weight:700;text-decoration:none;background:var(--y);color:var(--ink);border:1px solid transparent;border-radius:0;line-height:1.3}
+
+.button:hover:not(:disabled){background:#ffdf56;text-decoration:none}
+
+.submit{justify-content:space-between;width:100%;min-height:54px;padding-inline:20px;clip-path:polygon(4% 0,100% 0,96% 100%,0 100%)}
+
+.submit:focus-visible{clip-path:none}
+
+.report{color:var(--error);font-size:14px;overflow-wrap:anywhere}
+.report:not(:empty){margin-top:13px}
+
+.track{background:#101011;border:1px solid var(--line);border-top:3px solid var(--y);padding:23px;margin-top:25px}
+
+.track h3{font:400 25px/1.15 Russo,Manrope,sans-serif;color:var(--y)}
+
+.track p{margin:8px 0}
+.track-actions{display:flex;gap:18px;align-items:center;margin-top:15px;flex-wrap:wrap}
+
+.plain,[data-pwa-install]{background:none;border:0;text-decoration:underline;font:inherit;color:inherit;padding:8px 0;cursor:pointer}
+
+.track form:not([hidden]){display:grid;gap:7px;width:min(100%,400px);margin-top:18px}
+
+#copyInfo{font-size:13px;color:var(--muted)}
+#copyFallback{margin-top:8px}
+
+.contacts{display:flex;justify-content:space-between;align-items:center;gap:25px;padding-block:clamp(42px,6vw,78px)}
+
+.contacts h2{color:var(--y)}
+.contacts>a{font-weight:700;font-size:clamp(23px,3.2vw,45px);white-space:nowrap;letter-spacing:-.025em}
+.contacts>a .ico{width:.68em;height:.68em;vertical-align:.03em;color:var(--y)}
+
+footer{background:#151517}
+
+.foot{display:flex;justify-content:space-between;align-items:center;gap:25px;padding-block:24px}
+
+.footer-brand{display:block;width:180px;flex:none}
+.footer-brand img{width:100%;height:auto}
+.foot>div{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+.foot a,.foot button{font-size:13px;color:var(--muted)}
+
+.document .top{background:var(--ink)}
+.document .rates{padding-block:clamp(42px,5vw,78px)}
+
+.demohead{font:400 clamp(34px,5.3vw,72px)/1.07 Russo,Manrope,sans-serif;color:var(--y);text-transform:uppercase;max-width:25ch}
+
+.demotitle{font:400 clamp(23px,3vw,36px)/1.12 Russo,Manrope,sans-serif;color:var(--text);text-transform:none}
+
+.document .track{border:1px solid var(--line);border-top:3px solid var(--y);padding:24px;background:#151517}
+
+.document .track ol{padding-left:22px}
+.document .track li+li{margin-top:7px}
+.document .track a{color:var(--y);text-decoration:underline}
+
+@media(max-width:900px){.ordergrid{grid-template-columns:minmax(0,1.55fr) minmax(248px,1fr);gap:24px}
+.ticket{padding:21px}
+.pair{gap:11px}
+.rate-details{flex-direction:column;gap:7px}
+}
+
+@media(max-width:700px){.booking{padding-block:40px 46px}
+.booking h2,.contacts h2{font-size:30px}
+
+.sectioncopy,.contacts p{font-size:15px}
+.ordergrid{grid-template-columns:minmax(0,1fr);gap:17px}
+.ticket{position:static;padding:23px}
+
+.rate-details{font-size:13px;padding-block:17px 23px}
+.contacts{align-items:flex-start;flex-direction:column;gap:17px}
+
+.foot{align-items:flex-start;flex-direction:column;gap:10px}
+.foot>div{gap:7px 16px}
+
+.track,.document .track{padding:16px}
+.track-actions{gap:9px}
+
+}
+
+@media(max-width:400px){.pair{grid-template-columns:1fr;gap:0}
+.field label,#rating label{font-size:14px}
+.seg label{padding-inline:19px}
+.ticket{padding:18px}
+.track h3{font-size:22px}
+}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}
+}
+
+/* The max-width hero and navigation share the same left datum on 1920px+ screens. */
+@media(min-width:1800px){.hero-a{padding-left:calc(70px + var(--gutter))}}
+/* Tablets keep the complete original cargo-side mark instead of cutting it with a narrow split. */
+@media(min-width:701px) and (max-width:1120px){
+  .hero-a{display:flex;flex-direction:column;min-height:0;gap:26px;padding:0}
+  .hero-a .hero-copy{align-self:stretch;max-width:none;padding:34px var(--gutter) 0}
+  .hero-a h1{font-size:clamp(39px,5.1vw,56px);margin-bottom:20px}
+  .hero-a .lead{max-width:46ch}
+  .hero-a .graphic{width:100%;height:auto;min-height:0;aspect-ratio:1.55;clip-path:none}
+  .hero-a .graphic img{object-position:center 48%}
+  .hero-a .graphic::before{clip-path:polygon(0 0,100% 0,100% 1%,0 1%)}
+}
+
+.test-banner{background:#ffc400;color:#0b0b0c;text-align:center;padding:9px 16px;font:700 13px/1.35 Manrope,Arial,sans-serif}.test-hint{color:#c8c4ba;font-size:13px;margin:0 0 15px}.contact-preview{font-weight:700;font-size:clamp(23px,3.2vw,45px)}input[readonly],textarea[readonly]{opacity:.85}.track a.button{color:#0b0b0c}
