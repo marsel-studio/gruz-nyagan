@@ -4,7 +4,7 @@
 'use strict';
 const ROOT = self.registration.scope;
 const OWN = 'gruz-preview-pwa@' + ROOT + ':';
-const CACHE = OWN + 'offline-preview-v6';
+const CACHE = OWN + 'offline-preview-v7';
 const url = path => new URL(path, ROOT).href;
 const CACHEABLE = new Set([
   'offline.html', 'offline.css', 'offline.js', 'manifest.webmanifest',
@@ -18,7 +18,7 @@ const BRAND = new Set([
   'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png',
   'icons/maskable-512.png', 'icons/touch-180.png'
 ].map(url));
-const REVISED = new Map(Array.from(BRAND, key => [key + '?v=6', key]));
+const REVISED = new Map(Array.from(BRAND, key => [key + '?v=7', key]));
 
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
