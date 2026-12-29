@@ -21,11 +21,11 @@ function draw(){
  const c=calculation(),rows=[];
  if(!c.missing)rows.push(row('Машина · '+(c.inter?c.km+' км':c.hours+' ч')+(c.night?' · ночь ×'+rates.nightMultiplier:''),c.vehicle));
  if(c.movers)rows.push(row('Грузчики · '+c.movers+' × '+c.hours+' ч',c.workers));
- if(c.ins)rows.push(row('Страховка (учебный запрос)',c.ins));
+ if(c.ins)rows.push(row('Страховка (запрос)',c.ins));
  $('items').replaceChildren(...rows);
  $('total').textContent=c.missing?'Нужны км':rub(c.total);
  $('tripLabel').textContent=c.inter?'Нягань → Межгород':'Нягань → Нягань';
- $('priceNote').textContent=c.missing?'Укажите километраж в одну сторону.':(c.hr===null?'Ночной коэффициент учтём после выбора времени. ':'')+'Учебный расчёт. Реальный заказ не оформляется.';
+ $('priceNote').textContent=c.missing?'Укажите километраж в одну сторону.':(c.hr===null?'Ночной коэффициент учтём после выбора времени. ':'')+'Стоимость по выбранным параметрам.';
 }
 function mode(){
  const inter=trip()==='inter',when=$('when').value,dated=when==='Другая дата';
