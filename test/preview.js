@@ -17,6 +17,7 @@ function calculation(){
  return {inter,hours,movers,km,night,missing,vehicle,workers,ins,total:vehicle+workers+ins,hr};
 }
 function draw(){
+ $('cargo200Hint').hidden=$('what').value!=='Груз 200';
  const c=calculation(),rows=[];
  if(!c.missing)rows.push(row('Машина · '+(c.inter?c.km+' км':c.hours+' ч')+(c.night?' · ночь ×'+rates.nightMultiplier:''),c.vehicle));
  if(c.movers)rows.push(row('Грузчики · '+c.movers+' × '+c.hours+' ч',c.workers));
@@ -40,7 +41,7 @@ form.addEventListener('submit',e=>{
  if(!form.reportValidity()||!$('consent').checked)return;
  const c=calculation();if(c.missing)return;
  $('exerciseTotal').textContent='Предварительная стоимость: '+rub(c.total)+'.';
- form.hidden=true;result.hidden=false;result.focus();result.scrollIntoView({block:'start'});
+ $('exerciseDemo').href='./demo.html#'+new URLSearchParams({cargo:$('what').value}).toString();form.hidden=true;result.hidden=false;result.focus();result.scrollIntoView({block:'start'});
 });
 $('newExercise').addEventListener('click',()=>{form.reset();result.hidden=true;form.hidden=false;mode();$('from').focus()});
 mode();$('send').disabled=false;
